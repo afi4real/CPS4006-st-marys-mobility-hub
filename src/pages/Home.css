@@ -1,0 +1,23 @@
+.home {
+  padding: 10px;
+}
+
+.home-img {
+  max-width: 256px;
+  max-height: 256px;
+  vertical-align: middle;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.tips {
+  background-color: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.tips ul {
+  padding-left: 20px;
+}
