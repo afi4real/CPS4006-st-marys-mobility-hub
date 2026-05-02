@@ -1,0 +1,49 @@
+.compare-container {
+  padding: 20px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.input-section input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.input-section button {
+  padding: 8px 15px;
+  background-color: #2c3e50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.input-section button:hover {
+  background-color: #1a252f;
+}
+
+.result-box {
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.result-box p {
+  margin: 5px 0;
+}
+
+.recommendation {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #2c3e50;
+}
