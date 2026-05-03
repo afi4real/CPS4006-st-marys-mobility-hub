@@ -18,6 +18,8 @@ function Header() {
           <li><Link to="/travel-modes">Travel Modes</Link></li>
           <li><Link to="/fare-estimator">Fare Estimator</Link></li>
           <li><Link to="/compare">Compare</Link></li>
+          <li><Link to= "live-updates">Live Updates</Link></li>
+          <li><Link to="/sustainability">Sustainability</Link></li>
         </ul>
       </nav>
     </header>
